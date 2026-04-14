@@ -1,0 +1,45 @@
+/* FORMULARIO */
+.form-box{
+    background-color: var(--bg-primary);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-box h3{
+    margin-bottom: var(--spacing-sm);
+}
+
+.form-box input{
+    padding: var(--spacing-sm);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    margin-right: var(--spacing-sm);
+}
+
+.form-box button{
+    padding: var(--spacing-sm);
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+/* TABLA */
+.table{
+    width: 100%;
+    background-color: var(--bg-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.table th{
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--spacing-sm);
+}
+
+.table td{
+    padding: var(--spacing-sm);
+    border-bottom: 1px solid var(--border-color);
+}
