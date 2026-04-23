@@ -1,0 +1,192 @@
+.page-layout {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "nav    main   sidebar"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 250px;
+    grid-template-rows: 80px 1fr 60px;
+    min-height: 100vh;
+    gap: 1px;
+    background: #ddd;
+}
+
+.header {
+    grid-area: header;
+    background: #63F8C6;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.nav {
+    grid-area: nav;
+    background: #fbfdfc;
+    color: rgb(10, 10, 10);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main {
+    grid-area: main;
+    background: white;
+    padding: 2rem;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #ffffff;
+    padding: 1rem;
+}
+
+.footer {
+    grid-area: footer;
+    background: #63F8C6;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-item {
+    background: #63F8C6;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.menu-item:hover {
+    background: #09C8A5;
+    color: white;
+}
+
+.menu-item.active {
+    background: #09C8A5;
+    color: white;
+}
+
+
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: #f6f7f6;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(15, 15, 15, 0.08);
+}
+
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chart-container,
+.data-table {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+.container {
+    display: flex;
+    gap: 20px;
+    
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 210px;
+    padding: 20px;
+    background: #BBFCE6;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.tabla {
+    background: #fffaf6;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background: #09C8A5;
+    color: white;
+    padding: 10px;
+    font-size: 13px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 12px;
+}
+
+
+.sidebar h3 {
+    margin-bottom: 15px;
+}
+
+.activity {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-item {
+    background: #63F8C6;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+.activity-item:hover {
+    background: #09C8A5;
+    color: white;
+}
